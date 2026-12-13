@@ -1,18 +1,18 @@
 # Subcellular CD44 polarization in human gliomas
 
-An independent exploratory project using spatial proteomics to study how proteins are organized within cancer cells and how that organization relates to nearby immune cells.
+An independent exploratory project using spatial proteomics to study how proteins are organized within brain cancer cells and how that organization relates to nearby immune cells.
 
 ## Motivation
 
 Conventional proteomics asks which proteins are present and how abundant they are. Spatial proteomics adds another question: where are those proteins? Here, I explore whether the distribution of a protein within a single cell can provide information about its interactions with surrounding cells in the tumor microenvironment.
 
-I focus on CD44, a protein involved in cell adhesion and migration. The goal is to develop an image-analysis workflow that moves from individual cell interfaces to tissue-wide polarization measurements and patient-level summaries. This project reuses publicly available multiplexed imaging and the original authors' cell segmentation and phenotype annotations.
+I focus on CD44, a protein involved in cell adhesion and migration in the brain. The goal is to develop an image-analysis workflow that moves from individual cell interfaces to tissue-wide polarization measurements and patient-level summaries. This project reuses publicly available multiplexed imaging and the original authors' cell segmentation and phenotype annotations.
 
 ## Visual overview
 
 ![Six-panel overview of subcellular CD44 polarization in human gliomas](figures/spatial_proteomics_overview.png)
 
-**Figure 1. Exploring CD44 polarization in human gliomas.** (A–B) Multiplexed tissue imaging, cell segmentation, and identification of tumor and immune cells. (C) CD44 distribution in three neighboring tumor–macrophage pairs. (D) Schematic of how polarization strength and direction are calculated using geometric and CD44-weighted cell centers. (E–F) Comparison of CD44 polarization strength and alignment toward nearby immune cells in three gliomas of different WHO grades. Filled points show observed alignment and open points show shuffled reference values reconstructed from rounded summaries. The pilot includes 106,174 tumor cells passing computational quality checks, with one patient per grade.
+**Figure 1. Exploring CD44 polarization in human gliomas in the brain.** (A–B) Multiplexed tissue imaging, cell segmentation, and identification of tumor and immune cells. (C) CD44 distribution in three neighboring tumor–macrophage pairs. (D) Schematic of how polarization strength and direction are calculated using geometric and CD44-weighted cell centers. (E–F) Comparison of CD44 polarization strength and alignment toward nearby immune cells in three gliomas of different WHO grades. Filled points show observed alignment and open points show shuffled reference values reconstructed from rounded summaries. The pilot includes 106,174 tumor cells passing computational quality checks, with one patient per grade.
 
 ## Analysis workflow
 
