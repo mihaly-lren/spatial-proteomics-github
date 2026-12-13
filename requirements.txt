@@ -1,0 +1,8 @@
+numpy
+pandas
+matplotlib
+pyarrow
+tifffile
+zarr>=3,<4
+s3fs
+ipykernel

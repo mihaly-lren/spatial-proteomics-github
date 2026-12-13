@@ -1,0 +1,25 @@
+# Biological input data, local caches, and generated results
+/data/
+/results/
+*.ome.zarr/
+*.zarr/
+*.npz
+*.npy
+*.parquet
+*.tif
+*.tiff
+
+# Python and Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.env
+.env.*
+
+# Local editor and OS files
+.vscode/
+.DS_Store
+*.log
